@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this replication archive, please cite the article below."
+title: "Replication archive for: Electrification and productive use among micro- and small-enterprises in rural North India"
+authors:
+  - family-names: Pelz
+    given-names: Setu
+  - family-names: Aklin
+    given-names: Michael
+  - family-names: Urpelainen
+    given-names: Johannes
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.7910/DVN/YAGQ6P
+    description: "Replication data and code, Harvard Dataverse"
+preferred-citation:
+  type: article
+  title: "Electrification and productive use among micro- and small-enterprises in rural North India"
+  authors:
+  - family-names: Pelz
+    given-names: Setu
+  - family-names: Aklin
+    given-names: Michael
+  - family-names: Urpelainen
+    given-names: Johannes
+  journal: "Energy Policy"
+  volume: 156
+  start: 112401
+  year: 2021
+  doi: 10.1016/j.enpol.2021.112401

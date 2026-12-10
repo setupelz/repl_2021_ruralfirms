@@ -1,0 +1,33 @@
+# R environment
+renv/library/
+renv/staging/
+renv/local/
+renv/cellar/
+renv/sandbox/
+.Rproj.user/
+.Rhistory
+.RData
+*.RData
+
+# Not for release
+/_not_for_release/
+/_local/
+
+# Files written by run_all.R for later inspection only
+/Data/processed/
+
+# Version 1 survey files and codebooks from Harvard Dataverse
+# (doi:10.7910/DVN/YAGQ6P). They hold interviewer and supervisor names, place
+# names below district and free-text answers; the codebooks print modal values
+# of those columns. Code/checks/deidentify_survey_files.py reads them from here.
+/Data/raw/dataverse_v1/
+
+# Manuscript source and PDFs (the article is published by Elsevier)
+/Manuscript/*.pdf
+/Manuscript/*.tex
+/Manuscript/*.bib
+/Manuscript/*.bst
+
+# OS / editor
+.DS_Store
+*~

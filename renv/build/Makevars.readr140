@@ -1,0 +1,4 @@
+CXXFLAGS += -include map
+CXX11FLAGS += -include map
+CXX14FLAGS += -include map
+CXX17FLAGS += -include map
