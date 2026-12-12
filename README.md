@@ -1,5 +1,9 @@
 # Electrification and productive use among micro- and small-enterprises in rural North India
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122629.svg)](https://doi.org/10.5281/zenodo.25122629)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25122629 (all versions).
+
 Replication archive for Pelz, S., Aklin, M. and Urpelainen, J. (2021). Electrification and productive use among micro- and small-enterprises in rural North India. *Energy Policy* 156, 112401. https://doi.org/10.1016/j.enpol.2021.112401
 
 Replication data and code deposit: Harvard Dataverse, https://doi.org/10.7910/DVN/YAGQ6P (CC0 1.0). How to cite: `CITATION.cff`. Replication notes: `REPLICATION.md`.
@@ -84,8 +88,8 @@ Two outputs are not in the paper and go to `Data/processed/unused/` (not tracked
 | `Data/raw/enterprise_survey_deidentified.csv` | Derived from the Dataverse enterprise file (`Ent data CLEAN FULL - with wattage and consumption.csv`) by `Code/checks/deidentify_survey_files.py` | doi:10.7910/DVN/YAGQ6P v1.0 | CC0 1.0 | yes |
 | `Data/raw/village_survey_deidentified.csv` | Derived from the Dataverse village file (`Village data CLEAN FULL 18July.csv`) by `Code/checks/deidentify_survey_files.py` | doi:10.7910/DVN/YAGQ6P v1.0 | CC0 1.0 | yes |
 | `Data/raw/questionnaires/questionnaire_{enterprise,village}.docx` | Harvard Dataverse (`Final Enterprise Questionnaire English Only 9Mar.docx`, `Final Village Questionnaire English only 9Mar.docx`) | doi:10.7910/DVN/YAGQ6P v1.0 | CC0 1.0 | yes |
-| Codebooks (`codebook_*.pdf`) | Harvard Dataverse | doi:10.7910/DVN/YAGQ6P v1.0 | CC0 1.0 | no (print modal values of identifier columns; on Dataverse) |
-| Original enterprise and village survey files | Harvard Dataverse; survey by Smart Power India and ISEP (REDI, doi:10.7910/DVN/1ZNLUY) | doi:10.7910/DVN/YAGQ6P v1.0 | CC0 1.0 | no (identifiable fields; on Dataverse) |
+| Codebooks (`codebook_*.pdf`) | Harvard Dataverse | doi:10.7910/DVN/YAGQ6P v1.0 | CC0 1.0 | no (print modal values of identifier columns; withdrawn from Dataverse in December 2026) |
+| Original enterprise and village survey files | Harvard Dataverse; survey by Smart Power India and ISEP (REDI, doi:10.7910/DVN/1ZNLUY) | doi:10.7910/DVN/YAGQ6P v1.0 | CC0 1.0 | no (identifiable fields; withdrawn from Dataverse in December 2026; version 2.0 holds the de-identified copies) |
 
 ## Licence
 
